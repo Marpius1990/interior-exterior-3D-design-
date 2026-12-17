@@ -1,0 +1,22 @@
+{
+  "name": "interior3d",
+  "private": true,
+  "version": "0.1.0",
+  "description": "App di interior ed exterior design 3D: monorepo (web, api, kernel geometrico, worker di parsing)",
+  "scripts": {
+    "dev:web": "pnpm --filter @interior3d/web dev",
+    "dev:api": "pnpm --filter @interior3d/api dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "@nestjs/core"
+    ]
+  }
+}
